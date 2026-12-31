@@ -37,7 +37,11 @@ LocalBox is a fully fledged **local first** music player originally meant for lo
 <img width="1920" height="1080" alt="{F9FE4D85-6CE2-492A-B1C7-F137571F6BC2}" src="https://github.com/user-attachments/assets/7ddb3f5a-a49b-4c81-ace0-d2e5d8cfbc71" /> <img width="1920" height="1080" alt="{E2C45D3A-3A93-4F44-A3D8-D002C46213BF}" src="https://github.com/user-attachments/assets/73adb688-54bb-4b30-84d1-4b87f822b146" />
 
 ## Mobile Images
-<img width="538" height="479" alt="image" src="https://github.com/user-attachments/assets/6c4924c6-5deb-4a73-b2c1-6b04c14b53e3" /> <img width="547" height="475" alt="image" src="https://github.com/user-attachments/assets/1a829ac8-aa5d-4643-8879-dbdcf74f0bfa" />
+<img width="429" height="762" alt="{8D152129-A89D-482C-849E-A4267EC70AB1}" src="https://github.com/user-attachments/assets/a6959778-13a2-403c-b543-201ceadc0bcc" />
+<img width="426" height="759" alt="image" src="https://github.com/user-attachments/assets/8fb922e9-a198-402e-bc51-25a5df29926c" />
+<img width="429" height="761" alt="{5C683427-920D-4443-B6AB-60A019E07189}" src="https://github.com/user-attachments/assets/821cd3d0-f4cb-43aa-98fc-091855df57f8" />
+<img width="426" height="762" alt="{14B59EC8-96B9-4272-8A92-8CF254B0BA7D}" src="https://github.com/user-attachments/assets/d0cb1f71-d111-4451-a5dc-8e0b23f76e8b" />
+
 
 <sub>Layouts are subject to change.</sub>
 
