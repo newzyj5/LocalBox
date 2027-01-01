@@ -12,14 +12,6 @@ LocalBox is a fully fledged **local-first** music player originally meant for lo
 <img width="1912" height="1079" alt="image" src="https://github.com/user-attachments/assets/9d644fc2-c49b-49e9-a9e8-58c73c7ba399" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/492d44b1-2aeb-4318-a3b6-e3e28fa34def" /> 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bc974e98-57ee-4cf5-a1b7-86efbdb8f9a9" /> 
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/af23732b-6262-4d6f-ba0f-351876a52a21" /> 
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0ccf3d29-1e2d-4837-99d8-3313c40afff7" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/26a7fc86-f10d-4529-9dce-d6bbc69945e3" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a830185c-3fa5-440c-8719-3fefc9669ceb" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86cd7e3d-5e07-4ec0-9ca1-e36cbaabc6fe" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/35ad921c-e0b3-482a-968e-3e48659c2ba7" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46234b4d-b56d-4d8d-b867-4d6dde694e4e" />
-
 
 <sub>Things are subject to change; the red background is merely a custom theme I set.</sub>
 
