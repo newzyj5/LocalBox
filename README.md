@@ -38,7 +38,7 @@ Q: How can I test LocalBox?\
 A: You can use the beta site, which usually has the latest builds (https://localboxmusic.netlify.app/beta). (If you don't add /beta, you are forced to use the oldest stable version of LocalBox.) Alternatively, you may go into branches and find the latest "winter-beta.html".
 
 Q: How can I get songs onto LocalBox?\
-A: There are plenty of ways to get your songs into LocalBox. The best way, if you're moving from Spotify, is to use https://spotdown.org, which is my go-to for importing songs. I would link a YouTube-to-MP3 converter, but my go-to got shut down, so I have none right now.
+A: There are plenty of ways to get your songs into LocalBox. The best way, if you're moving from Spotify, is to use a Spotify to MP3 converter. Alternatively if you can't find Spotify songs, you can use a YouTube to MP3 Converter.
 
 Q: I have a question that isn't answered here. What do I do?\
 A: DM me on Discord (newzytookyobitch) or write me an email (NewsyJ5@outlook.com).
