@@ -34,7 +34,20 @@
 LocalBox is a fully fledged **local first** music player originally meant for locked down devices such as school Chromebooks. However more recently it has been built for desktop users and coming soon for Android and iOS. Localbox aims to be light with tests showing that it uses around 250-300mb. I also compared **Localbox Desktop** to **Spotify Desktop** which showed Spotify (free version) using 900-1.3gb during use. Localbox also includes numerous features such as lyrics, backup imports / exports, and customization by default. At the moment I am also currently working on a lighter version of Localbox called "LocalBox Lite" Which instead of being Rust + Tauri like the normal desktop build lite will be built in pure Rust + eGUI.
 
 ## Images
-<img width="1920" height="1080" alt="{F9FE4D85-6CE2-492A-B1C7-F137571F6BC2}" src="https://github.com/user-attachments/assets/7ddb3f5a-a49b-4c81-ace0-d2e5d8cfbc71" /> <img width="1920" height="1080" alt="{E2C45D3A-3A93-4F44-A3D8-D002C46213BF}" src="https://github.com/user-attachments/assets/73adb688-54bb-4b30-84d1-4b87f822b146" />
+<img width="1912" height="1079" alt="image" src="https://github.com/user-attachments/assets/9d644fc2-c49b-49e9-a9e8-58c73c7ba399" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/492d44b1-2aeb-4318-a3b6-e3e28fa34def" /> 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bc974e98-57ee-4cf5-a1b7-86efbdb8f9a9" /> 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/af23732b-6262-4d6f-ba0f-351876a52a21" /> 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0ccf3d29-1e2d-4837-99d8-3313c40afff7" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/50bdfc0d-4c3f-4c47-ba2f-be7fb00987c5" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/26a7fc86-f10d-4529-9dce-d6bbc69945e3" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a830185c-3fa5-440c-8719-3fefc9669ceb" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86cd7e3d-5e07-4ec0-9ca1-e36cbaabc6fe" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/35ad921c-e0b3-482a-968e-3e48659c2ba7" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/46234b4d-b56d-4d8d-b867-4d6dde694e4e" />
+
+
+<sub>Things are subject to change, the red background is merely a custom theme I set.</sub>
 
 ## Mobile Images
 <img width="429" height="762" alt="{8D152129-A89D-482C-849E-A4267EC70AB1}" src="https://github.com/user-attachments/assets/a6959778-13a2-403c-b543-201ceadc0bcc" />
